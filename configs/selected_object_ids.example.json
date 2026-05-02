@@ -1,0 +1,19 @@
+{
+  "dataset_root": "filtered_dataset",
+  "num_per_category": 2,
+  "categories": [
+    "Box",
+    "Laptop"
+  ],
+  "selected_ids": {
+    "Box": [
+      "100141",
+      "47645"
+    ],
+    "Laptop": [
+      "9748",
+      "9968"
+    ]
+  }
+}
+

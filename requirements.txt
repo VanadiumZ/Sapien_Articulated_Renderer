@@ -1,0 +1,8 @@
+numpy>=1.24
+Pillow>=10.0
+sapien>=3.0.0
+tqdm>=4.66
+imageio>=2.34
+moviepy>=1.0
+opencv-python>=4.9
+

@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Local data and generated artifacts
+filtered_dataset/
+dataset/
+test_case/
+outputs/
+data_cache/
+sim_data/
+real_data/
+*.tar
+*.tar.gz
+*.zip
+*.7z
+
+# Rendered media and large binary assets
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.npy
+*.npz
+*.pkl
+*.obj
+*.mtl
+
+# Local notes and OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+

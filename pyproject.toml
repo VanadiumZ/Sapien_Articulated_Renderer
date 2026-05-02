@@ -1,0 +1,20 @@
+[project]
+name = "sapien-articulation-renderer"
+version = "0.1.0"
+description = "Utilities for rendering and curating articulated-object motion datasets with SAPIEN and PartNet-Mobility style assets."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "Pillow>=10.0",
+  "sapien>=3.0.0",
+  "tqdm>=4.66",
+  "imageio>=2.34",
+  "moviepy>=1.0",
+  "opencv-python>=4.9",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
