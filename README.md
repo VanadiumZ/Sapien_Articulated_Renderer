@@ -51,6 +51,20 @@ example pipeline.
 
 See [docs/data_layout.md](docs/data_layout.md) for the expected object and output layouts.
 
+## Manual Review Frontend
+
+This project includes a lightweight browser-based frontend for manually reviewing rendered
+articulation videos:
+
+```bash
+python src/render_filter_tool.py --render-dir outputs/top5_render --dataset-dir filtered_dataset
+```
+
+The tool starts a local web UI where you can inspect each rendered object motion and label it as
+`keep`, `delete`, or `adjust`. Labels are saved as `manual_filter_labels.json` under the render
+directory. The organization scripts then use those labels to decide which renders enter the final
+training cache, which ones are discarded, and which ones should be re-rendered.
+
 ## Quick Start
 
 Render a small selected subset:
